@@ -94,6 +94,10 @@ export const aboutData = [
         url: "https://drive.google.com/file/d/1Dr0AjotfLDhhGoLlO7w5vMJlsNHzHoe3/view?usp=sharing",
       },
       {
+        title: "OWASP Top 10 LLM y GenAI (Snyk)",
+        url: "/certificados/owasp-llm-genai.jpg",
+      },
+      {
         title: "Diseño Interfaz UI Esencial",
         url: "https://www.linkedin.com/learning/certificates/6cfb52bf43e05a3dc726ecfc617ab736a3c147a478b9304a02b3a106c2b78f41",
       },
