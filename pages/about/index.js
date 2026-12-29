@@ -53,10 +53,6 @@ export const aboutData = [
         stage: "2026",
       },
       {
-        title: "N8N: Automatización con IA",
-        stage: "2026 - En curso",
-      },
-      {
         title: "Grado Superior DAW - IES Mare Nostrum",
         stage: "2024 - 2026",
       },
@@ -205,6 +201,8 @@ const About = () => {
             desarrollo Front-end, más de 210 horas de diseño UX/UI, y un Grado Superior en Desarrollo de Aplicaciones Web (DAW),
             con prácticas en empresa en 2026, donde desarrollé una aplicación full stack real
             con arquitectura por capas y testing automatizado.
+            <br />
+            Actualmente me estoy formando en ciberseguridad aplicada a la IA (OWASP Top 10 para LLM y GenAI).
             <br />
             Me muevo bien en entornos de cambio, aprendo rápido y disfruto resolver
             problemas. Soy automotivada, orientada a resultados, empática y curiosa.
