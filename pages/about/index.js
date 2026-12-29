@@ -203,7 +203,7 @@ const About = () => {
           >
             Mi formación incluye un bootcamp intensivo de más de 800 horas con foco en
             desarrollo Front-end, más de 210 horas de diseño UX/UI, y un Grado Superior en Desarrollo de Aplicaciones Web (DAW),
-            con prácticas en empresa desde marzo 2026. — donde desarrollé una aplicación full stack real
+            con prácticas en empresa en 2026, donde desarrollé una aplicación full stack real
             con arquitectura por capas y testing automatizado.
             <br />
             Me muevo bien en entornos de cambio, aprendo rápido y disfruto resolver
